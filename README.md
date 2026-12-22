@@ -1,146 +1,151 @@
-<!-- AYUSHMAN PATRO | TERMINAL COMMAND CENTER + 3D CONTRIBUTION TERRAIN -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=0:06110B,50:0B2415,100:123D25&text=AYUSHMAN%20PATRO&fontColor=62FF91&fontSize=44&fontAlignY=40&desc=ELECTRONICS%20%2F%20AI%20%2F%20COMPUTATIONAL%20ENGINEERING&descSize=12&descColor=A7F3C0&descAlignY=65" width="100%" alt="Ayushman Patro terminal header"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:07130D,45:102A1A,100:07130D&text=AYUSHMAN%20PATRO&fontColor=E8FFF0&fontSize=48&fontAlignY=43&desc=ENGINEERING%20INTELLIGENCE%20INTO%20REAL%20SYSTEMS&descSize=13&descColor=82DFA1&descAlignY=68" width="100%" alt="Ayushman Patro — Engineering portfolio"/>
 
-<code>ayushman@github ~ $ neofetch --live</code>
+<br/>
+
+<a href="https://github.com/callmetechnophile"><img src="https://img.shields.io/badge/GitHub-callmetechnophile-12251A?style=flat&logo=github&logoColor=9CF5B5" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="https://img.shields.io/badge/LinkedIn-Connect-12251A?style=flat&logo=linkedin&logoColor=9CF5B5" alt="LinkedIn"/></a>
+<a href="https://callmetechnophile.tech"><img src="https://img.shields.io/badge/Portfolio-Explore-12251A?style=flat&logo=vercel&logoColor=9CF5B5" alt="Portfolio"/></a>
+<a href="https://orcid.org/0009-0008-8885-9904"><img src="https://img.shields.io/badge/ORCID-Research-12251A?style=flat&logo=orcid&logoColor=9CF5B5" alt="ORCID"/></a>
+
+<br/><br/>
+
+**Multidisciplinary Engineer** · Electronics · Computing · Intelligent Systems
+
+*I research, architect and prototype systems at the intersection of electronics, computational engineering and artificial intelligence.*
+
+Bengaluru, India
 
 </div>
 
+---
+
+## Profile
+
+I am an Electronics and Communication Engineering student focused on understanding and building systems across the hardware–software boundary.
+
+My work spans intelligent computation, embedded platforms, robotics, semiconductor devices and engineering tools. I approach projects from first principles: understand the constraints, design the architecture, build a working implementation and validate it with measurable results.
+
+## Engineering domains
+
 <table>
 <tr>
-<td width="28%" align="center" valign="middle">
-<img src="https://avatars.githubusercontent.com/u/166318522?v=4" width="170" alt="Ayushman Patro avatar"/><br/>
-<strong>AYUSHMAN PATRO</strong><br/>
-<code>@callmetechnophile</code>
+<td width="50%" valign="top">
+
+**Artificial Intelligence**
+
+- Deep learning and transformer architectures
+- Mixture-of-Experts and computer vision
+- Edge AI and intelligent agents
+
+**Computational Engineering**
+
+- Compiler and language design
+- Systems programming
+- Parallel and heterogeneous computing
+
+**Electronics & VLSI**
+
+- CMOS and transistor-level design
+- RTL, FPGA and digital architecture
+- PCB design and circuit development
+
 </td>
-<td width="72%" valign="middle">
+<td width="50%" valign="top">
 
-```text
-┌─[ IDENTITY ]────────────────────────────┐
-│ Ayushman Patro                          │
-│ Electronics & Communication Engineering │
-├─[ TELEMETRY ]───────────────────────────┤
-│ focus          AI · Robotics · VLSI     │
-│ systems        Embedded · Computing     │
-│ research       Semiconductors · Materials│
-│ location       Bengaluru, India         │
-│ status         ONLINE · BUILDING         │
-└─────────────────────────────────────────┘
-```
+**Embedded Systems & Robotics**
 
-**Engineering the boundary between intelligent software and physical systems.**
+- MCU and embedded architecture
+- Sensor fusion and autonomous systems
+- UAVs and robotic platforms
+
+**Semiconductor Technology**
+
+- Device physics and emerging transistors
+- Memory architectures
+- Semiconductor process and materials research
+
+**Advanced Computing**
+
+- Computational physics
+- Quantum computing
+- Materials intelligence
 
 </td>
 </tr>
 </table>
 
----
-
-## `$ tail -n 7 /var/log/build.log`
-
-```text
-[ok] identity loaded: Ayushman Patro
-[ok] discipline: Electronics & Communication Engineering
-[ok] research: AI, semiconductor devices, computational systems
-[ok] hardware: embedded systems, robotics, FPGA, PCB
-[ok] software: Python, Rust, C, Julia, ML systems
-[run] Designing, prototyping, simulating and validating systems.
-```
-
----
-
-## `$ cat /etc/research-domains`
-
-| DOMAIN | ACTIVE AREAS |
-|:--|:--|
-| AI & Machine Learning | Transformers, MoE, Computer Vision, Edge AI |
-| Computational Engineering | Compiler Design, Systems Programming, Parallel Computing |
-| Electronics & VLSI | CMOS, Transistor-Level Design, FPGA, RTL, ASIC |
-| Embedded & Robotics | MCU Architecture, Sensor Fusion, UAVs, Autonomous Systems |
-| Semiconductor Technology | Device Physics, Emerging Transistors, Memory Architectures |
-| Advanced Research | Materials Intelligence, Quantum Computing, Computational Physics |
-
----
-
-## `$ which --all toolchain`
+## Selected work
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=python,c,rust,julia,java,js,ts,linux,pytorch,tensorflow,opencv,docker,kubernetes,aws,gcp,react,fastapi,postgres,git&theme=dark&perline=7" alt="Engineering toolchain"/>
+
+<a href="https://github.com/callmetechnophile/workline"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=workline&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Workline repository"/></a>
+<a href="https://github.com/callmetechnophile/radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=radar&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Radar repository"/></a>
+<a href="https://github.com/callmetechnophile/cuprum"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=cuprum&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Cuprum repository"/></a>
+<a href="https://github.com/callmetechnophile/skills"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=skills&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Skills repository"/></a>
+
 </div>
 
-```text
-HARDWARE / EDA
+## Technology
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,c,rust,julia,java,js,ts,linux,pytorch,tensorflow,opencv,docker,kubernetes,aws,gcp,react,fastapi,postgres,git&theme=dark&perline=9" alt="Technology stack"/>
+
+</div>
+
+**Hardware & EDA**  
 Cadence Virtuoso · KiCad · Altium Designer · FPGA · RTL · PCB Design
 
-SYSTEMS / COMPUTING
-Python · C · Rust · Julia · Linux · Compiler Toolchains
-```
+**Systems & Software**  
+Python · C · Rust · Julia · Linux · Compiler Toolchains · Machine Learning
 
----
-
-## `$ git launchpad --all`
+## GitHub activity
 
 <div align="center">
-<a href="https://github.com/callmetechnophile/workline"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=workline&bg_color=06110B&title_color=62FF91&text_color=B7DCC2&icon_color=62FF91&border_color=17472A" width="49%" alt="Workline project"/></a>
-<a href="https://github.com/callmetechnophile/radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=radar&bg_color=06110B&title_color=62FF91&text_color=B7DCC2&icon_color=62FF91&border_color=17472A" width="49%" alt="Radar project"/></a>
-<a href="https://github.com/callmetechnophile/cuprum"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=cuprum&bg_color=06110B&title_color=62FF91&text_color=B7DCC2&icon_color=62FF91&border_color=17472A" width="49%" alt="Cuprum project"/></a>
-<a href="https://github.com/callmetechnophile/skills"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=skills&bg_color=06110B&title_color=62FF91&text_color=B7DCC2&icon_color=62FF91&border_color=17472A" width="49%" alt="Skills repository"/></a>
-</div>
 
----
+<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=76E69A&icon_color=76E69A&text_color=B8CDBE" width="49%" alt="GitHub statistics"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&hide_border=true&bg_color=00000000&title_color=76E69A&text_color=B8CDBE" width="49%" alt="Most used languages"/>
 
-## `$ git status --short`
-
-<div align="center">
-<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&bg_color=06110B&title_color=62FF91&icon_color=62FF91&text_color=B7DCC2" width="49%" alt="GitHub telemetry"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&hide_border=true&bg_color=06110B&title_color=62FF91&text_color=B7DCC2" width="49%" alt="Language telemetry"/>
 <br/>
-<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&background=06110B&ring=62FF91&fire=62FF91&currStreakNum=62FF91&sideNums=62FF91&currStreakLabel=62FF91&sideLabels=B7DCC2&dates=7FA98A" width="85%" alt="Contribution streak"/>
+
+<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&background=00000000&ring=76E69A&fire=76E69A&currStreakNum=76E69A&sideNums=76E69A&currStreakLabel=76E69A&sideLabels=B8CDBE&dates=82998A" width="82%" alt="GitHub contribution streak"/>
+
 </div>
 
----
-
-## `$ git log --graph --all`
+## Interactive contribution terrain
 
 <div align="center">
 
 <a href="https://callmetechnophile.github.io/callmetechnophile/">
-  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Open interactive Three.js 3D contribution terrain"/>
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution overview — open interactive Three.js scene"/>
 </a>
 
-**[OPEN INTERACTIVE 3D CONTRIBUTION FIELD ↗](https://callmetechnophile.github.io/callmetechnophile/)**
+**[Explore the interactive Three.js contribution scene ↗](https://callmetechnophile.github.io/callmetechnophile/)**
 
-<sub>WebGL · Three.js · Perspective camera · Orbit controls · Animated voxel terrain · GitHub contribution data</sub>
+<sub>Animated voxel terrain · WebGL · Perspective camera · Orbit controls</sub>
 
 </div>
----
 
-## `$ git log --graph --activity`
+## Activity timeline
 
 <div align="center">
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=callmetechnophile&bg_color=06110B&color=62FF91&line=2EAA62&point=FFFFFF&area=true&hide_border=true&custom_title=BUILD%20ACTIVITY" width="100%" alt="GitHub activity graph"/>
+
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=callmetechnophile&bg_color=00000000&color=76E69A&line=3CA66A&point=E8FFF0&area=true&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity"/>
+
 </div>
 
 ---
 
-## `$ ssh ayushman@github`
-
-```text
-Connection established.
-
-GitHub     github.com/callmetechnophile
-LinkedIn   linkedin.com/in/callmetechnophile
-Portfolio  callmetechnophile.tech
-
-SESSION    OPEN TO ENGINEERING, RESEARCH & COLLABORATION
-```
-
 <div align="center">
-<a href="https://github.com/callmetechnophile"><img src="https://img.shields.io/badge/GitHub-06200F?style=for-the-badge&logo=github&logoColor=62FF91" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="https://img.shields.io/badge/LinkedIn-06200F?style=for-the-badge&logo=linkedin&logoColor=62FF91" alt="LinkedIn"/></a>
-<a href="https://callmetechnophile.tech"><img src="https://img.shields.io/badge/Portfolio-06200F?style=for-the-badge&logo=vercel&logoColor=62FF91" alt="Portfolio"/></a>
-<br/>
-<strong>ENGINEER · RESEARCHER · BUILDER</strong><br/>
-<sub>Building useful systems. Shipping in public.</sub>
+
+**ENGINEER · RESEARCHER · BUILDER**
+
+Building at the boundary of hardware and intelligence.
+
+<a href="https://callmetechnophile.tech">Portfolio</a> &nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/callmetechnophile/">LinkedIn</a> &nbsp;·&nbsp;
+<a href="https://github.com/callmetechnophile">GitHub</a>
+
 </div>
