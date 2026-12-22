@@ -96,7 +96,7 @@ Python · C · Rust · Julia · Linux · Compiler Toolchains
 <img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&bg_color=06110B&title_color=62FF91&icon_color=62FF91&text_color=B7DCC2" width="49%" alt="GitHub telemetry"/>
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&hide_border=true&bg_color=06110B&title_color=62FF91&text_color=B7DCC2" width="49%" alt="Language telemetry"/>
 <br/>
-<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&background=06110B&ring=62FF91&fire=62FF91&currStreakLabel=62FF91&sideLabels=B7DCC2&dates=7FA98A" width="85%" alt="Contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&background=06110B&ring=62FF91&fire=62FF91&currStreakNum=62FF91&sideNums=62FF91&currStreakLabel=62FF91&sideLabels=B7DCC2&dates=7FA98A" width="85%" alt="Contribution streak"/>
 </div>
 
 ---
