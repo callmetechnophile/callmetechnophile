@@ -114,19 +114,27 @@ Python · C · Rust · Julia · Linux · Compiler Toolchains · Machine Learning
 
 </div>
 
-## Interactive contribution terrain
+## Interactive contribution experience
 
 <div align="center">
 
+### Your GitHub activity, rendered in real 3D.
+
+Explore the contribution terrain in a dedicated WebGL experience with an orbiting camera, animated voxel geometry and contribution-driven heights.
+
+<br/>
+
 <a href="https://callmetechnophile.github.io/callmetechnophile/">
-<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D GitHub contribution overview — open interactive Three.js scene"/>
+  <img src="https://img.shields.io/badge/LAUNCH%203D%20EXPERIENCE-62FF91?style=for-the-badge&logo=threedotjs&logoColor=07110B&labelColor=102719" alt="Launch interactive Three.js experience"/>
 </a>
 
-**[Explore the interactive Three.js contribution scene ↗](https://callmetechnophile.github.io/callmetechnophile/)**
+<br/><br/>
 
-<sub>Animated voxel terrain · WebGL · Perspective camera · Orbit controls</sub>
+<sub>THREE.JS · WEBGL · ORBIT CONTROLS · LIVE CONTRIBUTION DATA</sub>
 
 </div>
+
+> GitHub README supports static images, not embedded WebGL canvases. Launch the experience above to interact with the actual 3D scene.
 
 ## Activity timeline
 
