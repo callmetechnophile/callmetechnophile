@@ -38,7 +38,7 @@ md.text((4,0),"Ayushman",font=FONT,fill=255,stroke_width=0)
 cells=[]
 for yy in range(0,105,7):
     for xx in range(0,540,7):
-        if mask.getpixel((xx+3,yy+3))>80: cells.append((xx,yy))
+        if mask.getpixel((min(xx+3,539),min(yy+3,104)))>80: cells.append((xx,yy))
 random.seed(41); order=cells[:]; random.shuffle(order)
 frames=[]
 total=max(1,len(order))
