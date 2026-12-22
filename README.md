@@ -113,7 +113,7 @@ Python · C · Rust · Julia · Linux · Compiler Toolchains
 ## `$ git log --graph --activity`
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=callmetechnophile&bg_color=06110B&color=62FF91&line=2EAA62&point=FFFFFF&area=true&hide_border=true&custom_title=BUILD%20ACTIVITY" width="100%" alt="GitHub activity graph"/>
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=callmetechnophile&bg_color=06110B&color=62FF91&line=2EAA62&point=FFFFFF&area=true&hide_border=true&custom_title=BUILD%20ACTIVITY" width="100%" alt="GitHub activity graph"/>
 </div>
 
 ---
