@@ -104,10 +104,16 @@ Python · C · Rust · Julia · Linux · Compiler Toolchains
 ## `$ git log --graph --all`
 
 <div align="center">
-<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="3D isometric GitHub contribution skyline"/>
-<sub>3D contribution terrain · Generated daily from GitHub contribution data</sub>
-</div>
 
+<a href="https://callmetechnophile.github.io/callmetechnophile/">
+  <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Open interactive Three.js 3D contribution terrain"/>
+</a>
+
+**[OPEN INTERACTIVE 3D CONTRIBUTION FIELD ↗](https://callmetechnophile.github.io/callmetechnophile/)**
+
+<sub>WebGL · Three.js · Perspective camera · Orbit controls · Animated voxel terrain · GitHub contribution data</sub>
+
+</div>
 ---
 
 ## `$ git log --graph --activity`
