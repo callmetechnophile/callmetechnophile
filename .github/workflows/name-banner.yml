@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "scripts/generate-name-banner.py"
+      - "README.md"
       - ".github/workflows/name-banner.yml"
   workflow_dispatch:
 
