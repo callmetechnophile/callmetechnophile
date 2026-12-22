@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:07130D,45:102A1A,100:07130D&text=AYUSHMAN%20PATRO&fontColor=E8FFF0&fontSize=48&fontAlignY=43&desc=ENGINEERING%20INTELLIGENCE%20INTO%20REAL%20SYSTEMS&descSize=13&descColor=82DFA1&descAlignY=68" width="100%" alt="Ayushman Patro — Engineering portfolio"/>
+<img src="./assets/ayushman-pixel-reveal.gif" width="100%" alt="Ayushman — animated pixel reveal name banner"/>
 
 <br/>
 
