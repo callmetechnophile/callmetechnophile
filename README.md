@@ -136,11 +136,13 @@ Explore the contribution terrain in a dedicated WebGL experience with an orbitin
 
 > GitHub README supports static images, not embedded WebGL canvases. Launch the experience above to interact with the actual 3D scene.
 
-## Activity timeline
+## About · Git history
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=callmetechnophile&bg_color=00000000&color=76E69A&line=3CA66A&point=E8FFF0&area=true&hide_border=true&custom_title=Contribution%20activity" width="100%" alt="GitHub contribution activity"/>
+<img src="./assets/commit-timeline-reveal.gif" width="100%" alt="Animated Git history: commits progressively appear from an empty terminal to the latest commit"/>
+
+<sub>REAL REPOSITORY HISTORY · PROGRESSIVE COMMIT REVEAL · AUTO-REFRESHED BY GITHUB ACTIONS</sub>
 
 </div>
 
