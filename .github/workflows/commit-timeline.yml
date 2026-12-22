@@ -23,7 +23,7 @@ jobs:
       - run: pip install pillow
       - name: Generate timeline from real Git history
         env:
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/generate-commit-timeline.py
       - name: Commit generated animation
         run: |
