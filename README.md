@@ -50,6 +50,8 @@ My work spans intelligent computation, embedded platforms, robotics, semiconduct
 <a href="https://github.com/callmetechnophile/radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=radar&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Radar repository"/></a>
 <a href="https://github.com/callmetechnophile/cuprum"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=cuprum&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Cuprum repository"/></a>
 <a href="https://github.com/callmetechnophile/skills"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=skills&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Skills repository"/></a>
+<a href="https://github.com/callmetechnophile/Fabric"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=Fabric&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="FABRIC compiler and language research repository"/></a>
+<a href="https://github.com/callmetechnophile/circuits"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=circuits&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="CIRCUITS scientific research orchestration repository"/></a>
 
 </div>
 
