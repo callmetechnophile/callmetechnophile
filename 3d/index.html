@@ -133,7 +133,7 @@ function makeLabel(text,center,normal,type){
  ctx.shadowColor='rgba(0,0,0,.55)';ctx.shadowBlur=9;
  ctx.fillText(text,256,96);
  const texture=new THREE.CanvasTexture(canvas);texture.colorSpace=THREE.SRGBColorSpace;texture.anisotropy=4;
- const width=type==='PENTAGON'?.66:.72,height=.27;
+ const width=type==='PENTAGON' ? 0.66 : 0.72,height=0.27;
  const label=new THREE.Mesh(new THREE.PlaneGeometry(width,height),new THREE.MeshBasicMaterial({map:texture,transparent:true,depthWrite:false,side:THREE.DoubleSide,toneMapped:false}));
  label.position.copy(center).addScaledVector(normal,.018);
  label.quaternion.setFromUnitVectors(new THREE.Vector3(0,0,1),normal);
@@ -220,14 +220,18 @@ function showTooltip(repo,type,x,y){
  tooltip.style.left=Math.max(8,Math.min(x+14,ballHost.clientWidth-278))+'px';
  tooltip.style.top=Math.max(8,Math.min(y+12,ballHost.clientHeight-140))+'px';
 }
-function pointerMove(event){
- if(pointerStart){const dx=event.clientX-pointerStart.x,dy=event.clientY-pointerStart.y;if(Math.hypot(dx,dy)>5)dragged=true}
+function hitAt(clientX,clientY){
  const rect=renderer.domElement.getBoundingClientRect();
- pointer.x=((event.clientX-rect.left)/rect.width)*2-1;pointer.y=-((event.clientY-rect.top)/rect.height)*2+1;
+ pointer.x=((clientX-rect.left)/rect.width)*2-1;pointer.y=-((clientY-rect.top)/rect.height)*2+1;
  raycaster.setFromCamera(pointer,camera);
  const hits=raycaster.intersectObjects(interactiveFaces,false);
- if(hits.length){
-  const mesh=hits[0].object;hovered=mesh;renderer.domElement.style.cursor='pointer';
+ return hits.length?hits[0].object:null;
+}
+function pointerMove(event){
+ if(pointerStart){const dx=event.clientX-pointerStart.x,dy=event.clientY-pointerStart.y;if(Math.hypot(dx,dy)>5)dragged=true}
+ const rect=renderer.domElement.getBoundingClientRect(),mesh=hitAt(event.clientX,event.clientY);
+ if(mesh){
+  hovered=mesh;renderer.domElement.style.cursor='pointer';
   showTooltip(mesh.userData.repo,mesh.userData.type,event.clientX-rect.left,event.clientY-rect.top);
  }else{hovered=null;renderer.domElement.style.cursor='grab';tooltip.style.display='none'}
 }
@@ -235,9 +239,11 @@ renderer.domElement.addEventListener('pointerdown',event=>{pointerStart={x:event
 renderer.domElement.addEventListener('pointermove',pointerMove);
 renderer.domElement.addEventListener('pointerup',()=>{pointerStart=null;renderer.domElement.style.cursor=hovered?'pointer':'grab'});
 renderer.domElement.addEventListener('pointerleave',()=>{hovered=null;pointerStart=null;tooltip.style.display='none';renderer.domElement.style.cursor='grab'});
-renderer.domElement.addEventListener('click',()=>{
- if(dragged||!hovered)return;
- selectRepo(hovered.userData.repo,hovered.userData.type,true);
+renderer.domElement.addEventListener('click',event=>{
+ if(dragged)return;
+ const mesh=hitAt(event.clientX,event.clientY)||hovered;
+ if(!mesh)return;
+ selectRepo(mesh.userData.repo,mesh.userData.type,true);
 });
 document.getElementById('repo-link').addEventListener('click',event=>{
  if(!selected){event.preventDefault();return}
