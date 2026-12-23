@@ -25,22 +25,13 @@
 
 ---
 
-## 🧬 Profile
+## 🧭 Engineering overview
 
-I am an Electronics and Communication Engineering student focused on understanding and building systems across the hardware–software boundary.
+<div align="center">
 
-My work spans intelligent computation, embedded platforms, robotics, semiconductor devices and engineering tools. I approach projects from first principles: understand the constraints, design the architecture, build a working implementation and validate it with measurable results.
+<img src="./assets/glass-engineering-overview.svg" width="100%" alt="Glassmorphism engineering overview: six engineering domains and an engineering profile panel"/>
 
-## 🧭 Engineering domains
-
-| Domain | Areas of exploration |
-|:--|:--|
-| 🧠 **Artificial Intelligence** | Deep learning · Transformers · MoE · Computer vision · Edge AI |
-| ⚙️ **Computational Engineering** | Compiler design · Systems programming · Parallel computing |
-| 🔌 **Electronics & VLSI** | CMOS · Transistor-level design · FPGA · RTL · ASIC |
-| 🤖 **Embedded & Robotics** | MCU architecture · Sensor fusion · Autonomous systems · UAVs |
-| 🔬 **Semiconductor Technology** | Device physics · Emerging transistors · Memory architectures |
-| 🌌 **Advanced Computing** | Computational physics · Quantum computing · Materials intelligence |
+</div>
 
 ## 🚀 Selected engineering work
 
