@@ -96,8 +96,6 @@
 <img src="./assets/contributions-preview.svg" width="100%" alt="CONTRIBUTIONS — preview of the interactive repository football and live repository summary"/>
 </a>
 
-<sub>STATIC PREVIEW · OPEN THE LIVE GITHUB PAGES VIEW TO ROTATE THE REPOSITORY MAP, INSPECT FACE DETAILS AND SELECT A REPOSITORY.</sub>
-
 </div>
 
 <div align="center">
