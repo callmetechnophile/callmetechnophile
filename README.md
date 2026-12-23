@@ -64,11 +64,11 @@
 
 <br/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&line_height=35&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="47%" alt="GitHub statistics"/>&nbsp;&nbsp;<img src="./assets/languages-donut.svg" width="47%" alt="Most used languages — gradient donut chart with legend"/>
+<img align="top" src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&line_height=47&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="47%" alt="GitHub statistics"/>&nbsp;&nbsp;<img align="top" src="./assets/languages-donut.svg" width="47%" alt="Most used languages — gradient donut chart with legend"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&border_radius=22&background=171923&ring=D9A6EE&fire=E77BC0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D9A6EE&sideLabels=C9D1DC&dates=8993A4" width="92%" alt="Contribution totals, current streak and longest streak"/>
+<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&border_radius=22&background=171923&ring=D9A6EE&fire=E77BC0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D9A6EE&sideLabels=C9D1DC&dates=8993A4" width="96%" alt="Contribution totals, current streak and longest streak"/>
 
 </div>
 
