@@ -14,7 +14,7 @@ permissions:
 
 # Serialize all workflows that write generated assets to main.
 concurrency:
-  group: generated-profile-assets
+  group: name-banner-generator
   cancel-in-progress: false
 
 jobs:
@@ -34,8 +34,17 @@ jobs:
           git add assets/ayushman-pixel-reveal.gif
           if ! git diff --cached --quiet; then
             git commit -m "chore: generate animated pixel name banner"
-            git pull --rebase origin main
-            git push
+            for attempt in 1 2 3 4 5; do
+              git pull --rebase origin main
+              if git push; then
+                exit 0
+              fi
+              echo "Push rejected (attempt $attempt); retrying after fetching latest main."
+              git rebase --abort || true
+              sleep $((attempt * 3))
+            done
+            echo "Unable to push generated banner after 5 attempts."
+            exit 1
           else
             echo "No banner changes."
           fi
