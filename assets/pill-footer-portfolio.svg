@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="271" height="66" viewBox="0 0 271 66" role="img" aria-label="PORTFOLIO EXPLORE">
+ <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30283f"/><stop offset="1" stop-color="#171c27"/></linearGradient><linearGradient id="a"><stop stop-color="#e7b3e9"/><stop offset="1" stop-color="#bba2f1"/></linearGradient></defs>
+ <rect x="2" y="2" width="267" height="62" rx="31" fill="url(#g)" stroke="#b8a4c9" stroke-opacity=".58" stroke-width="1.5"/>
+ <rect x="5" y="5" width="261" height="56" rx="28" fill="none" stroke="#fff" stroke-opacity=".07"/>
+ <circle cx="34" cy="33" r="17" fill="#a36bc5" fill-opacity=".2" stroke="#d9b5e8" stroke-opacity=".55"/>
+ <text x="34" y="39" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="20" font-weight="800" fill="#f4dff7">◎</text>
+ <text x="62" y="29" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" letter-spacing=".35" fill="#f5eff8">PORTFOLIO</text>
+ <text x="62" y="47" font-family="Inter,Arial,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.15" fill="#c8afd9">EXPLORE</text>
+ </svg>
