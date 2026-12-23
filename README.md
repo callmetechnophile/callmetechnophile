@@ -7,7 +7,7 @@
 <a href="https://github.com/callmetechnophile"><img src="./assets/pill-github.svg" width="190" height="54" alt="GitHub — callmetechnophile"/></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/callmetechnophile/"><img src="./assets/pill-linkedin.svg" width="190" height="54" alt="LinkedIn — Connect"/></a>&nbsp;&nbsp;
 <a href="https://callmetechnophile.tech"><img src="./assets/pill-portfolio.svg" width="190" height="54" alt="Portfolio — Explore"/></a>&nbsp;&nbsp;
-<a href="https://orcid.org/0009-0008-8885-9904"><img src="./assets/pill-orcid.svg" width="190" height="54" alt="ORCID — Research"/>
+<a href="https://orcid.org/0009-0008-8885-9904"><img src="./assets/pill-orcid.svg" width="190" height="54" alt="ORCID — Research"/></a>
 
 <br/><br/>
 
