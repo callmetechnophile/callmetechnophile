@@ -39,12 +39,12 @@
 
 <br/>
 
-<a href="https://github.com/callmetechnophile/workline"><img src="./assets/pill-workline.svg" height="66" alt="Open Workline repository"/></a>
-<a href="https://github.com/callmetechnophile/radar"><img src="./assets/pill-radar.svg" height="66" alt="Open Radar repository"/></a>
-<a href="https://github.com/callmetechnophile/cuprum"><img src="./assets/pill-cuprum.svg" height="66" alt="Open Cuprum repository"/></a>
-<a href="https://github.com/callmetechnophile/skills"><img src="./assets/pill-skills.svg" height="66" alt="Open Skills repository"/></a>
-<a href="https://github.com/callmetechnophile/Fabric"><img src="./assets/pill-fabric.svg" height="66" alt="Open FABRIC repository"/></a>
-<a href="https://github.com/callmetechnophile/circuits"><img src="./assets/pill-circuits.svg" height="66" alt="Open Circuits repository"/></a>
+<a href="https://github.com/callmetechnophile/workline"><img src="./assets/pill-workline.svg" width="32%" height="66" alt="Open Workline repository"/></a>
+<a href="https://github.com/callmetechnophile/radar"><img src="./assets/pill-radar.svg" width="32%" height="66" alt="Open Radar repository"/></a>
+<a href="https://github.com/callmetechnophile/cuprum"><img src="./assets/pill-cuprum.svg" width="32%" height="66" alt="Open Cuprum repository"/></a>
+<a href="https://github.com/callmetechnophile/skills"><img src="./assets/pill-skills.svg" width="32%" height="66" alt="Open Skills repository"/></a>
+<a href="https://github.com/callmetechnophile/Fabric"><img src="./assets/pill-fabric.svg" width="32%" height="66" alt="Open FABRIC repository"/></a>
+<a href="https://github.com/callmetechnophile/circuits"><img src="./assets/pill-circuits.svg" width="32%" height="66" alt="Open Circuits repository"/></a>
 
 </div>
 
