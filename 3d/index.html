@@ -177,8 +177,9 @@ function buildBall(){
   pentagons.push(points);
  });
  let index=0;
- hexes.forEach(points=>makePoly(points,repos[index%repos.length],'HEXAGON',index++));
- pentagons.forEach(points=>makePoly(points,repos[index%repos.length],'PENTAGON',index++));
+ const faceRepo=i=>repos[i]||({name:'Repository directory '+(i-repos.length+1),visibility:'public',description:'Explore the complete repository catalogue and discover additional engineering projects.',html_url:'https://github.com/'+owner+'?tab=repositories',language:'—',stargazers_count:0,forks_count:0,open_issues_count:0,watchers_count:0,size:0});
+ hexes.forEach(points=>{const i=index++;makePoly(points,faceRepo(i),'HEXAGON',i)});
+ pentagons.forEach(points=>{const i=index++;makePoly(points,faceRepo(i),'PENTAGON',i)});
  raw.dispose();
 }
 buildBall();
