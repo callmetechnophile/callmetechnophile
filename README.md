@@ -106,7 +106,6 @@
 
 <a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="https://img.shields.io/badge/↗_ENTER_INTERACTIVE_3D_EXPERIENCE-9A5BD5?style=for-the-badge&labelColor=21152B" alt="Launch interactive Three.js experience"/></a>
 
-<sub>THREE.JS · WEBGL · ORBIT CONTROLS · LIVE CONTRIBUTION DATA</sub>
 
 </div>
 
