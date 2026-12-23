@@ -1,93 +1,59 @@
 <div align="center">
 
-<img src="./assets/ayushman-pixel-reveal.gif" width="100%" alt="Ayushman — animated pixel reveal name banner"/>
+<img src="./assets/ayushman-pixel-reveal.gif" width="100%" alt="Ayushman Patro — animated pixel reveal profile banner"/>
 
 <br/>
 
-<a href="https://github.com/callmetechnophile"><img src="https://img.shields.io/badge/GitHub-callmetechnophile-12251A?style=flat&logo=github&logoColor=9CF5B5" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="https://img.shields.io/badge/LinkedIn-Connect-12251A?style=flat&logo=linkedin&logoColor=9CF5B5" alt="LinkedIn"/></a>
-<a href="https://callmetechnophile.tech"><img src="https://img.shields.io/badge/Portfolio-Explore-12251A?style=flat&logo=vercel&logoColor=9CF5B5" alt="Portfolio"/></a>
-<a href="https://orcid.org/0009-0008-8885-9904"><img src="https://img.shields.io/badge/ORCID-Research-12251A?style=flat&logo=orcid&logoColor=9CF5B5" alt="ORCID"/></a>
+<a href="https://github.com/callmetechnophile"><img src="https://img.shields.io/badge/GitHub-callmetechnophile-24202B?style=flat&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
+<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="https://img.shields.io/badge/LinkedIn-Connect-24202B?style=flat&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
+<a href="https://callmetechnophile.tech"><img src="https://img.shields.io/badge/Portfolio-Explore-24202B?style=flat&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/></a>
+<a href="https://orcid.org/0009-0008-8885-9904"><img src="https://img.shields.io/badge/ORCID-Research-24202B?style=flat&logo=orcid&logoColor=A6CE39" alt="ORCID"/></a>
 
 <br/><br/>
 
-**Multidisciplinary Engineer** · Electronics · Computing · Intelligent Systems
+**⚡ MULTIDISCIPLINARY ENGINEER** · 🔌 Electronics · 🧠 AI · ⚙️ Computational Systems
 
 *I research, architect and prototype systems at the intersection of electronics, computational engineering and artificial intelligence.*
 
-Bengaluru, India
+📍 Bengaluru, India
+
+<br/>
+
+<a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="https://img.shields.io/badge/✦_OPEN_INTERACTIVE_3D_PROFILE-9A5BD5?style=for-the-badge&labelColor=21152B" alt="Open interactive 3D glass profile"/></a>
 
 </div>
 
 ---
 
-## Profile
+## 🧬 Profile
 
 I am an Electronics and Communication Engineering student focused on understanding and building systems across the hardware–software boundary.
 
 My work spans intelligent computation, embedded platforms, robotics, semiconductor devices and engineering tools. I approach projects from first principles: understand the constraints, design the architecture, build a working implementation and validate it with measurable results.
 
-## Engineering domains
+## 🧭 Engineering domains
 
-<table>
-<tr>
-<td width="50%" valign="top">
+| Domain | Areas of exploration |
+|:--|:--|
+| 🧠 **Artificial Intelligence** | Deep learning · Transformers · MoE · Computer vision · Edge AI |
+| ⚙️ **Computational Engineering** | Compiler design · Systems programming · Parallel computing |
+| 🔌 **Electronics & VLSI** | CMOS · Transistor-level design · FPGA · RTL · ASIC |
+| 🤖 **Embedded & Robotics** | MCU architecture · Sensor fusion · Autonomous systems · UAVs |
+| 🔬 **Semiconductor Technology** | Device physics · Emerging transistors · Memory architectures |
+| 🌌 **Advanced Computing** | Computational physics · Quantum computing · Materials intelligence |
 
-**Artificial Intelligence**
-
-- Deep learning and transformer architectures
-- Mixture-of-Experts and computer vision
-- Edge AI and intelligent agents
-
-**Computational Engineering**
-
-- Compiler and language design
-- Systems programming
-- Parallel and heterogeneous computing
-
-**Electronics & VLSI**
-
-- CMOS and transistor-level design
-- RTL, FPGA and digital architecture
-- PCB design and circuit development
-
-</td>
-<td width="50%" valign="top">
-
-**Embedded Systems & Robotics**
-
-- MCU and embedded architecture
-- Sensor fusion and autonomous systems
-- UAVs and robotic platforms
-
-**Semiconductor Technology**
-
-- Device physics and emerging transistors
-- Memory architectures
-- Semiconductor process and materials research
-
-**Advanced Computing**
-
-- Computational physics
-- Quantum computing
-- Materials intelligence
-
-</td>
-</tr>
-</table>
-
-## Selected work
+## 🚀 Selected engineering work
 
 <div align="center">
 
-<a href="https://github.com/callmetechnophile/workline"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=workline&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Workline repository"/></a>
-<a href="https://github.com/callmetechnophile/radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=radar&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Radar repository"/></a>
-<a href="https://github.com/callmetechnophile/cuprum"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=cuprum&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Cuprum repository"/></a>
-<a href="https://github.com/callmetechnophile/skills"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=skills&theme=transparent&hide_border=true&title_color=76E69A&text_color=B8CDBE&icon_color=76E69A" width="49%" alt="Skills repository"/></a>
+<a href="https://github.com/callmetechnophile/workline"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=workline&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Workline repository"/></a>
+<a href="https://github.com/callmetechnophile/radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=radar&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Radar repository"/></a>
+<a href="https://github.com/callmetechnophile/cuprum"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=cuprum&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Cuprum repository"/></a>
+<a href="https://github.com/callmetechnophile/skills"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=skills&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Skills repository"/></a>
 
 </div>
 
-## Technology
+## 🧰 Technology stack
 
 <div align="center">
 
@@ -95,52 +61,46 @@ My work spans intelligent computation, embedded platforms, robotics, semiconduct
 
 </div>
 
-**Hardware & EDA**  
-Cadence Virtuoso · KiCad · Altium Designer · FPGA · RTL · PCB Design
+| Focus | Technologies |
+|:--|:--|
+| 🔩 **Hardware & EDA** | Cadence Virtuoso · KiCad · Altium Designer · FPGA · RTL · PCB |
+| 🧑‍💻 **Systems & Software** | Python · C · Rust · Julia · Linux · Compiler toolchains |
+| 🧠 **AI & Computing** | PyTorch · TensorFlow · OpenCV · CUDA · Distributed systems |
 
-**Systems & Software**  
-Python · C · Rust · Julia · Linux · Compiler Toolchains · Machine Learning
-
-## GitHub activity
+## 📊 GitHub activity
 
 <div align="center">
 
-<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=76E69A&icon_color=76E69A&text_color=B8CDBE" width="49%" alt="GitHub statistics"/>
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&hide_border=true&bg_color=00000000&title_color=76E69A&text_color=B8CDBE" width="49%" alt="Most used languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="49%" alt="GitHub statistics"/>
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&hide_border=true&bg_color=00000000&title_color=D9A6EE&text_color=C9D1DC" width="49%" alt="Most used languages"/>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&background=00000000&ring=76E69A&fire=76E69A&currStreakNum=76E69A&sideNums=76E69A&currStreakLabel=76E69A&sideLabels=B8CDBE&dates=82998A" width="82%" alt="GitHub contribution streak"/>
+<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&background=00000000&ring=D9A6EE&fire=E77BC0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D9A6EE&sideLabels=C9D1DC&dates=8993A4" width="82%" alt="GitHub contribution streak"/>
 
 </div>
 
-## Interactive contribution experience
+## 🧊 3D contribution field
+
+**Your GitHub activity, rendered as an animated 3D contribution terrain.**
 
 <div align="center">
 
-### Your GitHub activity, rendered in real 3D.
-
-Explore the contribution terrain in a dedicated WebGL experience with an orbiting camera, animated voxel geometry and contribution-driven heights.
-
-<br/>
-
 <a href="https://callmetechnophile.github.io/callmetechnophile/">
-  <img src="https://img.shields.io/badge/LAUNCH%203D%20EXPERIENCE-62FF91?style=for-the-badge&logo=threedotjs&logoColor=07110B&labelColor=102719" alt="Launch interactive Three.js experience"/>
+<img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D GitHub contribution field"/>
 </a>
 
-<br/><br/>
+<a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="https://img.shields.io/badge/↗_ENTER_INTERACTIVE_3D_EXPERIENCE-9A5BD5?style=for-the-badge&labelColor=21152B" alt="Launch interactive Three.js experience"/></a>
 
 <sub>THREE.JS · WEBGL · ORBIT CONTROLS · LIVE CONTRIBUTION DATA</sub>
 
 </div>
 
-> GitHub README supports static images, not embedded WebGL canvases. Launch the experience above to interact with the actual 3D scene.
-
-## About · Git history
+## 🧾 About · Git history
 
 <div align="center">
 
-<img src="./assets/commit-timeline-reveal.gif" width="100%" alt="Animated Git history: commits progressively appear from an empty terminal to the latest commit"/>
+<img src="./assets/commit-timeline-reveal.gif" width="100%" alt="Animated Git history — commits progressively appear from an empty terminal to the latest commit"/>
 
 <sub>REAL REPOSITORY HISTORY · PROGRESSIVE COMMIT REVEAL · AUTO-REFRESHED BY GITHUB ACTIONS</sub>
 
@@ -150,7 +110,7 @@ Explore the contribution terrain in a dedicated WebGL experience with an orbitin
 
 <div align="center">
 
-**ENGINEER · RESEARCHER · BUILDER**
+**⚡ ENGINEER · 🔬 RESEARCHER · 🛠️ BUILDER**
 
 Building at the boundary of hardware and intelligence.
 
