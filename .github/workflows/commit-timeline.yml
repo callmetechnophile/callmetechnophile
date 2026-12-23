@@ -38,12 +38,16 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh animated commit timeline"
             for attempt in 1 2 3 4 5; do
-              git pull --rebase origin main
+              if ! git pull --rebase origin main; then
+                echo "Rebase conflict on attempt $attempt; aborting and retrying."
+                git rebase --abort || true
+                sleep $((attempt * 3))
+                continue
+              fi
               if git push; then
                 exit 0
               fi
               echo "Push rejected (attempt $attempt); retrying after fetching latest main."
-              git rebase --abort || true
               sleep $((attempt * 3))
             done
             echo "Unable to push generated timeline after 5 attempts."
