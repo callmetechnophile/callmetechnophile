@@ -4,10 +4,10 @@
 
 <br/>
 
-<a href="https://github.com/callmetechnophile"><img src="./assets/pill-github.svg" height="66" alt="GitHub — callmetechnophile"/></a>
-<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="./assets/pill-linkedin.svg" height="66" alt="LinkedIn — Connect"/></a>
-<a href="https://callmetechnophile.tech"><img src="./assets/pill-portfolio.svg" height="66" alt="Portfolio — Explore"/></a>
-<a href="https://orcid.org/0009-0008-8885-9904"><img src="./assets/pill-orcid.svg" height="66" alt="ORCID — Research"/></a>
+<a href="https://github.com/callmetechnophile"><img src="./assets/pill-github.svg" height="54" alt="GitHub — callmetechnophile"/></a>
+<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="./assets/pill-linkedin.svg" height="54" alt="LinkedIn — Connect"/></a>
+<a href="https://callmetechnophile.tech"><img src="./assets/pill-portfolio.svg" height="54" alt="Portfolio — Explore"/></a>
+<a href="https://orcid.org/0009-0008-8885-9904"><img src="./assets/pill-orcid.svg" height="54" alt="ORCID — Research"/></a>
 
 <br/><br/>
 
