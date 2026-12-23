@@ -58,6 +58,8 @@
 
 </div>
 
+<br/>
+
 <div align="center">
 
 <img src="./assets/glass-activity-heading.svg" width="100%" alt="GitHub activity — live profile metrics"/>
