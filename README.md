@@ -64,19 +64,11 @@
 
 <br/>
 
-<table align="center" width="100%" role="presentation" cellpadding="0" cellspacing="0" style="border:0;background:transparent;">
-<tr>
-<td align="center" width="50%" style="border:0;padding:0 8px 0 0;">
-<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="100%" height="190" alt="GitHub statistics"/>
-</td>
-<td align="center" width="50%" style="border:0;padding:0 0 0 8px;">
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&langs_count=6&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&text_color=C9D1DC" width="100%" height="190" alt="Most used languages"/>
-</td>
-</tr>
-<tr><td colspan="2" align="center" style="border:0;padding:12px 0 0;">
+<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="47%" height="190" alt="GitHub statistics"/>&nbsp;&nbsp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&langs_count=6&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&text_color=C9D1DC" width="47%" height="190" alt="Most used languages"/>
+
+<br/>
+
 <img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&border_radius=22&background=171923&ring=D9A6EE&fire=E77BC0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D9A6EE&sideLabels=C9D1DC&dates=8993A4" width="92%" alt="Contribution totals, current streak and longest streak"/>
-</td></tr>
-</table>
 
 </div>
 
