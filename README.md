@@ -19,8 +19,6 @@
 
 <br/>
 
-<a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="./assets/pill-3d.svg" height="66" alt="Launch interactive 3D profile"/></a>
-
 </div>
 
 ---
@@ -95,8 +93,10 @@
 <div align="center">
 
 <a href="https://callmetechnophile.github.io/callmetechnophile/">
-<img src="./assets/contributions-preview.svg" width="100%" alt="CONTRIBUTIONS — interactive repository football with repository summary pentagon and launch control"/>
+<img src="./assets/contributions-preview.svg" width="100%" alt="CONTRIBUTIONS — preview of the interactive repository football and live repository summary"/>
 </a>
+
+<sub>STATIC PREVIEW · OPEN THE LIVE GITHUB PAGES VIEW TO ROTATE THE REPOSITORY MAP, INSPECT FACE DETAILS AND SELECT A REPOSITORY.</sub>
 
 </div>
 
