@@ -64,7 +64,7 @@
 
 <br/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="47%" height="190" alt="GitHub statistics"/>&nbsp;&nbsp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&langs_count=6&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&text_color=C9D1DC" width="47%" height="190" alt="Most used languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&line_height=35&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="47%" alt="GitHub statistics"/>&nbsp;&nbsp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&langs_count=6&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&text_color=C9D1DC" width="47%" alt="Most used languages"/>
 
 <br/>
 
