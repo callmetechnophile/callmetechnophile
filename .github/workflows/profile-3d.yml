@@ -1,6 +1,10 @@
 name: Generate 3D GitHub Contribution Profile
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/profile-3d.yml"
   schedule:
     - cron: "0 18 * * *"
   workflow_dispatch:
