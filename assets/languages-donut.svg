@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="365" viewBox="0 0 520 365" role="img" aria-labelledby="title desc">
+<title id="title">Most Used Languages</title><desc id="desc">Donut chart showing Python 52.36 percent, TypeScript 16.86 percent, Rust 12.71 percent, JavaScript 12.07 percent, HTML 3.27 percent and CSS 2.74 percent.</desc>
+<defs><linearGradient id="g0" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#76B8E8"/><stop offset="100%" stop-color="#3776AB"/></linearGradient>
+<linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#69A9F0"/><stop offset="100%" stop-color="#3178C6"/></linearGradient>
+<linearGradient id="g2" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#F2C4A5"/><stop offset="100%" stop-color="#D7A184"/></linearGradient>
+<linearGradient id="g3" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FFF28A"/><stop offset="100%" stop-color="#E7D84B"/></linearGradient>
+<linearGradient id="g4" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#FF8B63"/><stop offset="100%" stop-color="#E34F26"/></linearGradient>
+<linearGradient id="g5" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#B28AE8"/><stop offset="100%" stop-color="#6B3FA0"/></linearGradient><linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1B1C2A"/><stop offset="100%" stop-color="#141722"/></linearGradient></defs>
+<rect x="1" y="1" width="518" height="363" rx="26" fill="url(#card)" stroke="#292B3A"/>
+<text x="28" y="42" fill="#D9A6EE" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="700">Most Used Languages</text>
+<g><path d="M 260.00 52.00 A 78 78 0 1 1 248.48 207.14 L 252.91 177.47 A 48 48 0 1 0 260.00 82.00 Z" fill="url(#g0)" stroke="#171923" stroke-width="3"/>
+<path d="M 248.48 207.14 A 78 78 0 0 1 187.09 157.71 L 215.13 147.05 A 48 48 0 0 0 252.91 177.47 Z" fill="url(#g1)" stroke="#171923" stroke-width="3"/>
+<path d="M 187.09 157.71 A 78 78 0 0 1 189.28 97.10 L 216.48 109.75 A 48 48 0 0 0 215.13 147.05 Z" fill="url(#g2)" stroke="#171923" stroke-width="3"/>
+<path d="M 189.28 97.10 A 78 78 0 0 1 231.29 57.48 L 242.33 85.37 A 48 48 0 0 0 216.48 109.75 Z" fill="url(#g3)" stroke="#171923" stroke-width="3"/>
+<path d="M 231.29 57.48 A 78 78 0 0 1 246.69 53.14 L 251.81 82.70 A 48 48 0 0 0 242.33 85.37 Z" fill="url(#g4)" stroke="#171923" stroke-width="3"/>
+<path d="M 246.69 53.14 A 78 78 0 0 1 260.05 52.00 L 260.03 82.00 A 48 48 0 0 0 251.81 82.70 Z" fill="url(#g5)" stroke="#171923" stroke-width="3"/></g>
+<circle cx="260" cy="130" r="47" fill="#171923"/>
+<text x="260" y="127" text-anchor="middle" fill="#E9D5F5" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1.5">LANGUAGES</text>
+<text x="260" y="146" text-anchor="middle" fill="#8F96A8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="11">6 tracked</text>
+<path d="M28 224 H492" stroke="#303243" stroke-width="1"/>
+<circle cx="78" cy="253" r="5.5" fill="#3776AB"/><text x="92" y="258" class="legend">Python</text><text x="242" y="258" class="pct" text-anchor="end">52.36%</text>
+<circle cx="292" cy="253" r="5.5" fill="#3178C6"/><text x="306" y="258" class="legend">TypeScript</text><text x="456" y="258" class="pct" text-anchor="end">16.86%</text>
+<circle cx="78" cy="283" r="5.5" fill="#D7A184"/><text x="92" y="288" class="legend">Rust</text><text x="242" y="288" class="pct" text-anchor="end">12.71%</text>
+<circle cx="292" cy="283" r="5.5" fill="#E7D84B"/><text x="306" y="288" class="legend">JavaScript</text><text x="456" y="288" class="pct" text-anchor="end">12.07%</text>
+<circle cx="78" cy="313" r="5.5" fill="#E34F26"/><text x="92" y="318" class="legend">HTML</text><text x="242" y="318" class="pct" text-anchor="end">3.27%</text>
+<circle cx="292" cy="313" r="5.5" fill="#6B3FA0"/><text x="306" y="318" class="legend">CSS</text><text x="456" y="318" class="pct" text-anchor="end">2.74%</text>
+</svg>
