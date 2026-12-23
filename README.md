@@ -4,10 +4,10 @@
 
 <br/>
 
-<a href="https://github.com/callmetechnophile"><img src="https://img.shields.io/badge/GitHub-callmetechnophile-24202B?style=flat&logo=github&logoColor=FFFFFF" alt="GitHub"/></a>
-<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="https://img.shields.io/badge/LinkedIn-Connect-24202B?style=flat&logo=linkedin&logoColor=0A66C2" alt="LinkedIn"/></a>
-<a href="https://callmetechnophile.tech"><img src="https://img.shields.io/badge/Portfolio-Explore-24202B?style=flat&logo=vercel&logoColor=FFFFFF" alt="Portfolio"/></a>
-<a href="https://orcid.org/0009-0008-8885-9904"><img src="https://img.shields.io/badge/ORCID-Research-24202B?style=flat&logo=orcid&logoColor=A6CE39" alt="ORCID"/></a>
+<a href="https://github.com/callmetechnophile"><img src="./assets/pill-github.svg" height="66" alt="GitHub — callmetechnophile"/></a>
+<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="./assets/pill-linkedin.svg" height="66" alt="LinkedIn — Connect"/></a>
+<a href="https://callmetechnophile.tech"><img src="./assets/pill-portfolio.svg" height="66" alt="Portfolio — Explore"/></a>
+<a href="https://orcid.org/0009-0008-8885-9904"><img src="./assets/pill-orcid.svg" height="66" alt="ORCID — Research"/></a>
 
 <br/><br/>
 
@@ -19,7 +19,7 @@
 
 <br/>
 
-<a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="https://img.shields.io/badge/✦_OPEN_INTERACTIVE_3D_PROFILE-9A5BD5?style=for-the-badge&labelColor=21152B" alt="Open interactive 3D glass profile"/></a>
+<a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="./assets/pill-3d.svg" height="66" alt="Launch interactive 3D profile"/></a>
 
 </div>
 
@@ -39,12 +39,12 @@
 
 <br/>
 
-<a href="https://github.com/callmetechnophile/workline"><img src="https://img.shields.io/badge/WORKLINE-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Workline repository"/></a>
-<a href="https://github.com/callmetechnophile/radar"><img src="https://img.shields.io/badge/RADAR-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Radar repository"/></a>
-<a href="https://github.com/callmetechnophile/cuprum"><img src="https://img.shields.io/badge/CUPRUM-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Cuprum repository"/></a>
-<a href="https://github.com/callmetechnophile/skills"><img src="https://img.shields.io/badge/SKILLS-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Skills repository"/></a>
-<a href="https://github.com/callmetechnophile/Fabric"><img src="https://img.shields.io/badge/FABRIC-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="FABRIC repository"/></a>
-<a href="https://github.com/callmetechnophile/circuits"><img src="https://img.shields.io/badge/CIRCUITS-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Circuits repository"/></a>
+<a href="https://github.com/callmetechnophile/workline"><img src="./assets/pill-workline.svg" height="66" alt="Open Workline repository"/></a>
+<a href="https://github.com/callmetechnophile/radar"><img src="./assets/pill-radar.svg" height="66" alt="Open Radar repository"/></a>
+<a href="https://github.com/callmetechnophile/cuprum"><img src="./assets/pill-cuprum.svg" height="66" alt="Open Cuprum repository"/></a>
+<a href="https://github.com/callmetechnophile/skills"><img src="./assets/pill-skills.svg" height="66" alt="Open Skills repository"/></a>
+<a href="https://github.com/callmetechnophile/Fabric"><img src="./assets/pill-fabric.svg" height="66" alt="Open FABRIC repository"/></a>
+<a href="https://github.com/callmetechnophile/circuits"><img src="./assets/pill-circuits.svg" height="66" alt="Open Circuits repository"/></a>
 
 </div>
 
@@ -89,7 +89,7 @@
 <img src="./profile-3d-contrib/profile-green-animate.svg" width="100%" alt="Animated 3D GitHub contribution field"/>
 </a>
 
-<a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="https://img.shields.io/badge/↗_ENTER_INTERACTIVE_3D_EXPERIENCE-9A5BD5?style=for-the-badge&labelColor=21152B" alt="Launch interactive Three.js experience"/></a>
+<a href="https://callmetechnophile.github.io/callmetechnophile/"><img src="./assets/pill-3d.svg" height="66" alt="Launch interactive Three.js experience"/></a>
 
 
 </div>
@@ -118,11 +118,9 @@
 
 <br/>
 
-<a href="https://callmetechnophile.tech"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-EXPLORE-173D2B?style=for-the-badge&labelColor=10251C" alt="Portfolio — Explore"/></a>
-&nbsp;
-<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="https://img.shields.io/badge/💼_LINKEDIN-CONNECT-173D2B?style=for-the-badge&labelColor=10251C" alt="LinkedIn — Connect"/></a>
-&nbsp;
-<a href="https://github.com/callmetechnophile"><img src="https://img.shields.io/badge/⌘_GITHUB-PROFILE-173D2B?style=for-the-badge&labelColor=10251C" alt="GitHub — Profile"/></a>
+<a href="https://callmetechnophile.tech"><img src="./assets/pill-footer-portfolio.svg" height="66" alt="Portfolio — Explore"/></a>
+<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="./assets/pill-footer-linkedin.svg" height="66" alt="LinkedIn — Connect"/></a>
+<a href="https://github.com/callmetechnophile"><img src="./assets/pill-footer-github.svg" height="66" alt="GitHub — Profile"/></a>
 
 <br/><br/>
 
