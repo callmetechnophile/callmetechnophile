@@ -63,11 +63,32 @@ My work spans intelligent computation, embedded platforms, robotics, semiconduct
 
 </div>
 
-| Focus | Technologies |
-|:--|:--|
-| 🔩 **Hardware & EDA** | Cadence Virtuoso · KiCad · Altium Designer · FPGA · RTL · PCB |
-| 🧑‍💻 **Systems & Software** | Python · C · Rust · Julia · Linux · Compiler toolchains |
-| 🧠 **AI & Computing** | PyTorch · TensorFlow · OpenCV · CUDA · Distributed systems |
+<div align="center">
+
+<table>
+  <thead>
+    <tr>
+      <th align="center">Focus</th>
+      <th align="center">Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">🔩 <strong>Hardware &amp; EDA</strong></td>
+      <td align="center">Cadence Virtuoso · KiCad · Altium Designer · FPGA · RTL · PCB</td>
+    </tr>
+    <tr>
+      <td align="center">🧑‍💻 <strong>Systems &amp; Software</strong></td>
+      <td align="center">Python · C · Rust · Julia · Linux · Compiler toolchains</td>
+    </tr>
+    <tr>
+      <td align="center">🧠 <strong>AI &amp; Computing</strong></td>
+      <td align="center">PyTorch · TensorFlow · OpenCV · CUDA · Distributed systems</td>
+    </tr>
+  </tbody>
+</table>
+
+</div>
 
 ## 📊 GitHub activity
 
