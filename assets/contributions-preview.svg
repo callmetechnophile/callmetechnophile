@@ -1,22 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="520" viewBox="0 0 1120 520" role="img" aria-labelledby="title desc">
-<title id="title">Contributions — interactive repository football</title>
-<desc id="desc">A glassmorphism panel with a red and green soccer-ball-like repository map, a repository summary pentagon, and a link to the live interactive view.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="620" viewBox="0 0 1120 620" role="img" aria-labelledby="title desc">
+<title id="title">Contributions — interactive repository map</title>
+<desc id="desc">A spacious glassmorphism panel with a red and green faceted repository football, a readable repository metrics pentagon, and a prominent link to the live interactive map.</desc>
 <defs>
  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#211b30"/><stop offset=".55" stop-color="#171923"/><stop offset="1" stop-color="#101a20"/></linearGradient>
  <linearGradient id="red" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#ff4058"/><stop offset="1" stop-color="#a90020"/></linearGradient>
  <linearGradient id="green" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#65ef9a"/><stop offset="1" stop-color="#008d4d"/></linearGradient>
  <linearGradient id="button" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#a84fc7"/><stop offset="1" stop-color="#d84aa8"/></linearGradient>
  <radialGradient id="ballShade"><stop stop-color="#293044"/><stop offset="1" stop-color="#0b0e17"/></radialGradient>
- <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+ <filter id="glow"><feGaussianBlur stdDeviation="14"/></filter>
+ <clipPath id="ballClip"><ellipse cx="330" cy="324" rx="158" ry="174"/></clipPath>
 </defs>
-<rect x="8" y="8" width="1104" height="504" rx="34" fill="url(#panel)" stroke="#6e617e" stroke-opacity=".42" stroke-width="1.5"/>
-<rect x="9" y="9" width="1102" height="502" rx="34" fill="none" stroke="#fff" stroke-opacity=".055"/>
-<text x="54" y="65" fill="#f4eafa" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="750" letter-spacing="1.5">⬡ CONTRIBUTIONS</text>
-<text x="1065" y="62" text-anchor="end" fill="#d7a8e8" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="2">INTERACTIVE REPOSITORY MAP</text>
-<line x1="54" y1="88" x2="1066" y2="88" stroke="#fff" stroke-opacity=".12"/>
-<circle cx="330" cy="285" r="174" fill="#d83d55" opacity=".12" filter="url(#glow)"/>
-<circle cx="330" cy="285" r="153" fill="url(#ballShade)" stroke="#000" stroke-width="5"/>
-<g stroke="#08090c" stroke-width="4" stroke-linejoin="round">
+
+<rect x="8" y="8" width="1104" height="604" rx="34" fill="url(#panel)" stroke="#6e617e" stroke-opacity=".42" stroke-width="1.5"/>
+<rect x="9" y="9" width="1102" height="602" rx="34" fill="none" stroke="#fff" stroke-opacity=".055"/>
+
+<text x="54" y="66" fill="#f4eafa" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="750" letter-spacing="1.5">⬡ CONTRIBUTIONS</text>
+<text x="1065" y="62" text-anchor="end" fill="#d7a8e8" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">INTERACTIVE REPOSITORY MAP</text>
+<line x1="54" y1="91" x2="1066" y2="91" stroke="#fff" stroke-opacity=".12"/>
+
+<!-- Repository football -->
+<ellipse cx="330" cy="324" rx="178" ry="190" fill="#d83d55" opacity=".13" filter="url(#glow)"/>
+<ellipse cx="330" cy="324" rx="158" ry="174" fill="url(#ballShade)" stroke="#050609" stroke-width="7"/>
+<g clip-path="url(#ballClip)" stroke="#08090c" stroke-width="5" stroke-linejoin="round">
  <polygon points="330,153 369,181 354,226 306,226 291,181" fill="url(#green)"/>
  <polygon points="330,153 291,181 245,174 229,128 278,105" fill="url(#red)"/>
  <polygon points="369,181 415,174 454,207 436,254 389,226" fill="url(#red)"/>
@@ -33,20 +38,27 @@
  <polygon points="390,367 438,355 459,420 420,455 377,434" fill="url(#green)"/>
  <polygon points="330,411 377,434 365,478 295,478 283,434" fill="url(#red)"/>
 </g>
-<g fill="#f5d5ef" font-family="Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle">
- <text x="330" y="192">REPO</text><text x="247" y="150">REPO</text><text x="414" y="207">REPO</text><text x="330" y="290">REPO</text>
+<ellipse cx="330" cy="324" rx="158" ry="174" fill="none" stroke="#030407" stroke-width="7"/>
+<g fill="#fff0f7" font-family="Arial,sans-serif" font-size="14" font-weight="800" text-anchor="middle" letter-spacing=".5">
+ <text x="330" y="194">REPO</text><text x="247" y="154">REPO</text><text x="414" y="209">REPO</text><text x="330" y="292">REPO</text>
 </g>
-<text x="330" y="474" text-anchor="middle" fill="#b9c2d0" font-family="Arial,sans-serif" font-size="11">HOVER · SELECT · OPEN REPOSITORY</text>
-<rect x="575" y="112" width="482" height="324" rx="28" fill="#0d111b" fill-opacity=".54" stroke="#a58ab8" stroke-opacity=".25"/>
-<text x="612" y="151" fill="#e6b6ed" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700">Repository summary</text>
-<g transform="translate(820 270)">
- <polygon points="0,-92 88,-28 54,74 -54,74 -88,-28" fill="none" stroke="#8d8298" stroke-opacity=".55" stroke-width="1.5"/>
- <polygon points="0,-68 65,-21 40,54 -40,54 -65,-21" fill="none" stroke="#8d8298" stroke-opacity=".4" stroke-dasharray="4 5"/>
- <polygon points="0,-46 44,-14 27,37 -27,37 -44,-14" fill="none" stroke="#8d8298" stroke-opacity=".35" stroke-dasharray="3 4"/>
- <path d="M0 -73 L59 -19 L31 42 L-43 58 L-62 -20 Z" fill="#67e99a" fill-opacity=".22" stroke="#78e9a2" stroke-width="3"/>
- <g fill="#d9d1e2" font-family="Arial,sans-serif" font-size="11" text-anchor="middle"><text x="0" y="-105">STARS</text><text x="110" y="-28">FORKS</text><text x="67" y="96">ISSUES</text><text x="-67" y="96">SIZE</text><text x="-110" y="-28">WATCHERS</text></g>
+<text x="330" y="536" text-anchor="middle" fill="#c9b7d3" font-family="Arial,sans-serif" font-size="16" font-weight="600">Repository faces · Select on the live map</text>
+
+<!-- Repository summary -->
+<rect x="585" y="116" width="472" height="410" rx="28" fill="#0d111b" fill-opacity=".62" stroke="#a58ab8" stroke-opacity=".28" stroke-width="1.5"/>
+<text x="622" y="160" fill="#e6b6ed" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="750">Repository summary</text>
+<g transform="translate(820 333)">
+ <polygon points="0,-112 107,-35 66,90 -66,90 -107,-35" fill="none" stroke="#8d8298" stroke-opacity=".62" stroke-width="2"/>
+ <polygon points="0,-82 78,-25 48,66 -48,66 -78,-25" fill="none" stroke="#8d8298" stroke-opacity=".42" stroke-dasharray="5 5" stroke-width="1.5"/>
+ <polygon points="0,-54 51,-16 31,43 -31,43 -51,-16" fill="none" stroke="#8d8298" stroke-opacity=".35" stroke-dasharray="4 5" stroke-width="1.5"/>
+ <path d="M0 -88 L72 -23 L39 57 L-52 70 L-75 -24 Z" fill="#67e99a" fill-opacity=".22" stroke="#78e9a2" stroke-width="4"/>
+ <g fill="#e4d9eb" font-family="Arial,sans-serif" font-size="15" font-weight="600" text-anchor="middle">
+  <text x="0" y="-128">STARS</text><text x="132" y="-31">FORKS</text><text x="81" y="118">ISSUES</text><text x="-81" y="118">SIZE</text><text x="-132" y="-31">WATCHERS</text>
+ </g>
 </g>
-<text x="612" y="405" fill="#aeb9c8" font-family="Arial,sans-serif" font-size="13">Select a face to inspect its repository metrics.</text>
-<rect x="426" y="458" width="268" height="42" rx="21" fill="url(#button)" stroke="#f3c5ee" stroke-opacity=".35"/>
-<text x="560" y="485" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="800" letter-spacing="1.4">✦ OPEN LIVE REPOSITORY MAP</text>
+<text x="622" y="493" fill="#c1c8d5" font-family="Arial,sans-serif" font-size="16">Choose a repository face to inspect its metrics.</text>
+
+<!-- CTA is deliberately separated from both visual elements -->
+<rect x="410" y="558" width="300" height="46" rx="23" fill="url(#button)" stroke="#f3c5ee" stroke-opacity=".48" stroke-width="1.5"/>
+<text x="560" y="588" text-anchor="middle" fill="#fff" font-family="Inter,Arial,sans-serif" font-size="16" font-weight="800" letter-spacing="1">✦ OPEN LIVE REPOSITORY MAP</text>
 </svg>
