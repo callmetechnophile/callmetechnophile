@@ -60,23 +60,15 @@
 
 <div align="center">
 
-<table>
-<tr>
-<td align="center">
-
 <img src="./assets/glass-activity-heading.svg" width="100%" alt="GitHub activity — live profile metrics"/>
 
 <br/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="48%" alt="GitHub statistics"/>&nbsp;&nbsp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&text_color=C9D1DC" width="48%" alt="Most used languages"/>
+<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="44%" alt="GitHub statistics"/>&nbsp;&nbsp;<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=callmetechnophile&layout=compact&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&text_color=C9D1DC" width="44%" alt="Most used languages"/>
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&border_radius=22&background=171923&ring=D9A6EE&fire=E77BC0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D9A6EE&sideLabels=C9D1DC&dates=8993A4" width="100%" alt="Contribution totals, current streak and longest streak"/>
-
-</td>
-</tr>
-</table>
+<img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&border_radius=22&background=171923&ring=D9A6EE&fire=E77BC0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D9A6EE&sideLabels=C9D1DC&dates=8993A4" width="88%" alt="Contribution totals, current streak and longest streak"/>
 
 </div>
 
