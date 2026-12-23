@@ -226,7 +226,7 @@ function pointerMove(event){
  pointer.x=((event.clientX-rect.left)/rect.width)*2-1;pointer.y=-((event.clientY-rect.top)/rect.height)*2+1;
  raycaster.setFromCamera(pointer,camera);
  const hits=raycaster.intersectObjects(interactiveFaces,false);
- if(hits.length&&!controls.state){
+ if(hits.length){
   const mesh=hits[0].object;hovered=mesh;renderer.domElement.style.cursor='pointer';
   showTooltip(mesh.userData.repo,mesh.userData.type,event.clientX-rect.left,event.clientY-rect.top);
  }else{hovered=null;renderer.domElement.style.cursor='grab';tooltip.style.display='none'}
