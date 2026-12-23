@@ -112,12 +112,20 @@ My work spans intelligent computation, embedded platforms, robotics, semiconduct
 
 <div align="center">
 
-**⚡ ENGINEER · 🔬 RESEARCHER · 🛠️ BUILDER**
+### ⚡ ENGINEER&nbsp; · &nbsp;🔬 RESEARCHER&nbsp; · &nbsp;🛠️ BUILDER
 
-Building at the boundary of hardware and intelligence.
+**Engineering intelligent systems across electronics, computation and the physical world.**
 
-<a href="https://callmetechnophile.tech">Portfolio</a> &nbsp;·&nbsp;
-<a href="https://www.linkedin.com/in/callmetechnophile/">LinkedIn</a> &nbsp;·&nbsp;
-<a href="https://github.com/callmetechnophile">GitHub</a>
+<br/>
+
+<a href="https://callmetechnophile.tech"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-EXPLORE-173D2B?style=for-the-badge&labelColor=10251C" alt="Portfolio — Explore"/></a>
+&nbsp;
+<a href="https://www.linkedin.com/in/callmetechnophile/"><img src="https://img.shields.io/badge/💼_LINKEDIN-CONNECT-173D2B?style=for-the-badge&labelColor=10251C" alt="LinkedIn — Connect"/></a>
+&nbsp;
+<a href="https://github.com/callmetechnophile"><img src="https://img.shields.io/badge/⌘_GITHUB-PROFILE-173D2B?style=for-the-badge&labelColor=10251C" alt="GitHub — Profile"/></a>
+
+<br/><br/>
+
+<sub>📍 BENGALURU, INDIA &nbsp;·&nbsp; ELECTRONICS · AI · COMPUTATIONAL ENGINEERING</sub>
 
 </div>
