@@ -54,7 +54,7 @@
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python,c,rust,julia,java,js,ts,linux,pytorch,tensorflow,opencv,docker,kubernetes,aws,gcp,react,fastapi,postgres,git&theme=dark&perline=9" alt="Technology icons"/>
+<img src="https://skillicons.dev/icons?i=python,c,cpp,rust,julia,java,js,ts,html,css,linux,bash,ubuntu,arduino,raspberrypi,matlab,pytorch,tensorflow,opencv,docker,kubernetes,aws,gcp,react,nodejs,fastapi,postgres,sqlite,git,github&theme=dark&perline=10" alt="Technology icons"/>
 
 </div>
 
