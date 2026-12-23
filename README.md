@@ -64,7 +64,7 @@
 
 <br/>
 
-<img src="./assets/languages-donut.svg" width="47%" alt="Most used languages — gradient donut chart with legend"/>
+<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&line_height=35&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="47%" alt="GitHub statistics"/>&nbsp;&nbsp;<img src="./assets/languages-donut.svg" width="47%" alt="Most used languages — gradient donut chart with legend"/>
 
 <br/>
 
