@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Technology stack and engineering focus</title><desc id="d">Technology focus presented in a rounded dark glassmorphism panel.</desc>
+<defs><linearGradient id="p" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#292238" stop-opacity=".9"/><stop offset="1" stop-color="#111720" stop-opacity=".96"/></linearGradient><style>.h{font:700 27px Inter,Arial,sans-serif;fill:#f2edf7}.k{font:700 18px Inter,Arial,sans-serif;fill:#e6c4eb}.v{font:16px Inter,Arial,sans-serif;fill:#c2c5d0}.tag{font:700 12px Inter,Arial,sans-serif;fill:#c6a6df;letter-spacing:1.5px}</style></defs>
+<rect x="12" y="12" width="1176" height="316" rx="29" fill="url(#p)" stroke="#8b819a" stroke-opacity=".4"/>
+<text x="48" y="62" class="h">🧰  Technology stack</text>
+<text x="1148" y="60" class="tag" text-anchor="end">TOOLS · LANGUAGES · PLATFORMS</text>
+<g>
+<rect x="38" y="88" width="1124" height="64" rx="18" fill="#292637" fill-opacity=".72" stroke="#8b819a" stroke-opacity=".28"/><text x="64" y="126" class="k">🔩  HARDWARE &amp; EDA</text><text x="360" y="126" class="v">Cadence Virtuoso · KiCad · Altium Designer · FPGA · RTL · PCB</text>
+<rect x="38" y="166" width="1124" height="64" rx="18" fill="#292637" fill-opacity=".72" stroke="#8b819a" stroke-opacity=".28"/><text x="64" y="204" class="k">🧑‍💻  SYSTEMS &amp; SOFTWARE</text><text x="360" y="204" class="v">Python · C · Rust · Julia · Linux · Compiler toolchains</text>
+<rect x="38" y="244" width="1124" height="64" rx="18" fill="#292637" fill-opacity=".72" stroke="#8b819a" stroke-opacity=".28"/><text x="64" y="282" class="k">🧠  AI &amp; COMPUTING</text><text x="360" y="282" class="v">PyTorch · TensorFlow · OpenCV · CUDA · Distributed systems</text>
+</g></svg>
