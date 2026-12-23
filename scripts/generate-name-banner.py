@@ -1,4 +1,4 @@
-from PIL import Image, ImageDraw, ImageFont, ImageFilter
+from PIL import Image, ImageDraw, ImageFont, ImageFilter, ImageOps
 from urllib.request import urlopen
 from io import BytesIO
 import random, math, os
@@ -9,9 +9,9 @@ FONT_PATH="/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 FONT=ImageFont.truetype(FONT_PATH,70)
 SMALL=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf",14)
 SUB=ImageFont.truetype("/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf",17)
-NAME_FONT=ImageFont.truetype(FONT_PATH,60)
+NAME_FONT=ImageFont.truetype(FONT_PATH,68)
 NAME_TEXT="Ayushman"
-NAME_TRACKING=9
+NAME_TRACKING=4
 NAME_X=312
 NAME_Y=84
 
@@ -25,15 +25,15 @@ def base():
     d.text((310,40),"~/callmetechnophile $ whoami",font=SMALL,fill=(154,187,161))
     d.text((310,198),"Electronics  •  AI  •  Computational Systems",font=SUB,fill=(224,255,232))
     d.text((310,239),"Bengaluru, India   ·   @callmetechnophile",font=SMALL,fill=SOFT)
-    # avatar panel with circular pixelated identity mark
-    cx,cy=174,155
-    d.ellipse((53,34,295,276),fill=(10,44,23),outline=(43,166,80),width=3)
-    # draw initials as crisp block glyphs
-    d.rounded_rectangle((103,92,244,117),radius=12,fill=(0,8,3))
-    d.rounded_rectangle((119,124,145,222),radius=12,fill=(0,8,3))
-    d.rounded_rectangle((155,124,181,222),radius=12,fill=(0,8,3))
-    d.rounded_rectangle((191,124,217,222),radius=12,fill=(0,8,3))
-    d.rounded_rectangle((103,195,244,221),radius=12,fill=(0,8,3))
+    # Use the actual GitHub profile avatar. Never redraw or recolor its identity mark.
+    avatar_url="https://avatars.githubusercontent.com/u/166318522?v=4"
+    avatar=Image.open(BytesIO(urlopen(avatar_url,timeout=20).read())).convert("RGBA")
+    avatar=ImageOps.fit(avatar,(210,210),method=Image.Resampling.LANCZOS,centering=(.5,.5))
+    mask=Image.new("L",(210,210),0)
+    ImageDraw.Draw(mask).ellipse((0,0,209,209),fill=255)
+    im.paste(avatar,(69,50),mask)
+    d=ImageDraw.Draw(im)
+    d.ellipse((68,49,280,261),outline=(25,25,34),width=2)
     return im
 
 # Render the final word into a mask, then reveal its lit matrix cells from noise.
