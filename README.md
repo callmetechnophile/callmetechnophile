@@ -33,55 +33,36 @@
 
 </div>
 
-## 🚀 Selected engineering work
-
 <div align="center">
 
-<a href="https://github.com/callmetechnophile/workline"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=workline&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Workline repository"/></a>
-<a href="https://github.com/callmetechnophile/radar"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=radar&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Radar repository"/></a>
-<a href="https://github.com/callmetechnophile/cuprum"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=cuprum&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Cuprum repository"/></a>
-<a href="https://github.com/callmetechnophile/skills"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=skills&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="Skills repository"/></a>
-<a href="https://github.com/callmetechnophile/Fabric"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=Fabric&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="FABRIC compiler and language research repository"/></a>
-<a href="https://github.com/callmetechnophile/circuits"><img src="https://github-stats-extended.vercel.app/api/pin/?username=callmetechnophile&repo=circuits&theme=transparent&hide_border=true&title_color=D9A6EE&text_color=C9D1DC&icon_color=D9A6EE" width="49%" alt="CIRCUITS scientific research orchestration repository"/></a>
+<img src="./assets/glass-projects.svg" width="100%" alt="Six selected engineering projects presented as rounded glassmorphism cards"/>
 
-</div>
+<br/>
 
-## 🧰 Technology stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,c,rust,julia,java,js,ts,linux,pytorch,tensorflow,opencv,docker,kubernetes,aws,gcp,react,fastapi,postgres,git&theme=dark&perline=9" alt="Technology stack"/>
+<a href="https://github.com/callmetechnophile/workline"><img src="https://img.shields.io/badge/WORKLINE-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Workline repository"/></a>
+<a href="https://github.com/callmetechnophile/radar"><img src="https://img.shields.io/badge/RADAR-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Radar repository"/></a>
+<a href="https://github.com/callmetechnophile/cuprum"><img src="https://img.shields.io/badge/CUPRUM-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Cuprum repository"/></a>
+<a href="https://github.com/callmetechnophile/skills"><img src="https://img.shields.io/badge/SKILLS-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Skills repository"/></a>
+<a href="https://github.com/callmetechnophile/Fabric"><img src="https://img.shields.io/badge/FABRIC-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="FABRIC repository"/></a>
+<a href="https://github.com/callmetechnophile/circuits"><img src="https://img.shields.io/badge/CIRCUITS-OPEN-292238?style=for-the-badge&logo=github&logoColor=E5B8EB" alt="Circuits repository"/></a>
 
 </div>
 
 <div align="center">
 
-<table>
-  <thead>
-    <tr>
-      <th align="center">Focus</th>
-      <th align="center">Technologies</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center">🔩 <strong>Hardware &amp; EDA</strong></td>
-      <td align="center">Cadence Virtuoso · KiCad · Altium Designer · FPGA · RTL · PCB</td>
-    </tr>
-    <tr>
-      <td align="center">🧑‍💻 <strong>Systems &amp; Software</strong></td>
-      <td align="center">Python · C · Rust · Julia · Linux · Compiler toolchains</td>
-    </tr>
-    <tr>
-      <td align="center">🧠 <strong>AI &amp; Computing</strong></td>
-      <td align="center">PyTorch · TensorFlow · OpenCV · CUDA · Distributed systems</td>
-    </tr>
-  </tbody>
-</table>
+<img src="./assets/glass-technology.svg" width="100%" alt="Technology stack displayed in a rounded glassmorphism panel"/>
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=python,c,rust,julia,java,js,ts,linux,pytorch,tensorflow,opencv,docker,kubernetes,aws,gcp,react,fastapi,postgres,git&theme=dark&perline=9" alt="Technology icons"/>
 
 </div>
 
-## 📊 GitHub activity
+<div align="center">
+
+<img src="./assets/glass-activity-heading.svg" width="100%" alt="Glassmorphism GitHub activity section header"/>
+
+</div>
 
 <div align="center">
 
@@ -94,7 +75,11 @@
 
 </div>
 
-## 🧊 3D contribution field
+<div align="center">
+
+<img src="./assets/glass-3d-heading.svg" width="100%" alt="Glassmorphism 3D contribution section header"/>
+
+</div>
 
 **Your GitHub activity, rendered as an animated 3D contribution terrain.**
 
@@ -109,7 +94,11 @@
 
 </div>
 
-## 🧾 About · Git history
+<div align="center">
+
+<img src="./assets/glass-history-heading.svg" width="100%" alt="Glassmorphism Git history section header"/>
+
+</div>
 
 <div align="center">
 
