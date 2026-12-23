@@ -66,9 +66,27 @@
 
 <br/><br/>
 
-<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&line_height=47&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="96%" alt="GitHub statistics"/>
+<table width="100%" align="center">
+<tr>
+<td width="50%" align="center" valign="middle">
+
+<img src="https://github-stats-extended.vercel.app/api?username=callmetechnophile&show_icons=true&include_all_commits=true&line_height=47&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&icon_color=D9A6EE&text_color=C9D1DC" width="100%" alt="GitHub statistics — stars, commits, pull requests and issues"/>
+
+</td>
+<td width="50%" align="center" valign="middle">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=callmetechnophile&layout=donut&langs_count=6&hide_border=true&border_radius=22&bg_color=171923&title_color=D9A6EE&text_color=C9D1DC" width="100%" alt="Most used programming languages — donut chart and language key"/>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
 
 <img src="https://streak-stats.demolab.com/?user=callmetechnophile&hide_border=true&border_radius=22&background=171923&ring=D9A6EE&fire=E77BC0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=D9A6EE&sideLabels=C9D1DC&dates=8993A4" width="96%" alt="Contribution totals, current streak and longest streak"/>
+
+</td>
+</tr>
+</table>
 
 </div>
 
