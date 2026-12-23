@@ -12,14 +12,14 @@ GREEN = (63, 255, 112)
 SOFT = (150, 255, 177)
 
 FONT_DIR = "/usr/share/fonts/truetype/dejavu"
-NAME_FONT = ImageFont.truetype(f"{FONT_DIR}/DejaVuSans-Bold.ttf", 55)
+NAME_FONT = ImageFont.truetype(f"{FONT_DIR}/DejaVuSansMono-Bold.ttf", 47)
 SMALL = ImageFont.truetype(f"{FONT_DIR}/DejaVuSansMono.ttf", 14)
-SUB = ImageFont.truetype(f"{FONT_DIR}/DejaVuSansMono-Bold.ttf", 16)
+SUB = ImageFont.truetype(f"{FONT_DIR}/DejaVuSansMono-Bold.ttf", 15)
 
 NAME_TEXT = "Ayushman Patro"
-NAME_TRACKING = 2
-NAME_X = 310
-NAME_Y = 96
+NAME_TRACKING = 1
+NAME_X = 300
+NAME_Y = 99
 CELL = 6
 
 
@@ -40,17 +40,19 @@ def base():
         fill=PANEL, outline=(18, 58, 33), width=2
     )
 
-    # Subtle matrix texture, kept behind the original profile avatar.
+    # Phosphor matrix texture: square LED cells with restrained scanlines.
     for y in range(20, H - 20, 10):
         for x in range(20, W - 20, 10):
-            d.rectangle((x, y, x + 5, y + 5), fill=GRID)
+            d.rounded_rectangle((x, y, x + 5, y + 5), radius=1, fill=GRID)
+    for y in range(24, H - 20, 4):
+        d.line((20, y, W - 20, y), fill=(7, 27, 16), width=1)
 
-    d.text((310, 40), "~/callmetechnophile $ whoami",
+    d.text((300, 40), "~/callmetechnophile $ whoami",
            font=SMALL, fill=(154, 187, 161))
-    d.text((310, 198),
-           "Electronics  •  AI  •  Computational Engineering",
+    d.text((300, 198),
+           "ELECTRONICS  /  AI  /  COMPUTATIONAL ENGINEERING",
            font=SUB, fill=(224, 255, 232))
-    d.text((310, 239), "Bengaluru, India   ·   @callmetechnophile",
+    d.text((300, 239), "BENGALURU, INDIA   //   @CALLMETECHNOPHILE",
            font=SMALL, fill=SOFT)
 
     # Preserve the exact GitHub avatar artwork and its original colours.
